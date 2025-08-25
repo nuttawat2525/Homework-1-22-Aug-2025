@@ -1,0 +1,71 @@
+<html>
+    <head>
+        <title>Contact Me</title>
+    <style>
+        .inpute-el {
+            margin-top: 8px;
+            margin-bottom: 20px;
+        }
+        input {
+            width: 80%;
+        }
+        form {
+            border: 2px solid gray;
+            background-color: white;
+            width: 500px;
+            padding: 24px;
+            padding-left: 30px;
+            padding-bottom: 20px;
+            border-radius: 10px;
+        }
+        select {
+            width: 80%;
+            font-size: 15px;
+        }
+        .submit-btn {
+            margin-top: 20px;
+            width: 50px;
+        }
+    </style>
+    </head>
+    <body>
+        <hr>
+            <a href="./index.html">Home</a> |
+            <a href="./education.html">Education</a> |
+            <a href="./work.html">Work experience</a> |
+            <a href="./contact.html">Contact Me</a> |
+        <hr> 
+        <h1>Contact me</h1>
+        <form>
+            Enter your info <br>
+            <div class="inpute-el">
+                <label for="Your name">Your name :</label> <br>
+                <input type="text" id="Your name"> 
+            </div>
+            <div class="input-el">
+                <label for="Your Email">Your Email :</label> <br>
+                <input type="text" id="Your Email"> 
+            </div>
+            <p></p>
+            <div class="inpu-el">
+                <label for="Gender">Gender</label>
+            </div>
+            <div class="input-el">
+                <select>
+                    <option disabled selected>select.</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                </select>
+            </div>
+            <p></p>
+            <div class="input-el">
+                <label for="Message">Message :</label><br>
+                <textarea id="msg" rows="20" cols="50"></textarea>
+            </div>
+            <div class="input-el">
+                <input class="submit-btn" type="submit" value="send">
+                <input class="submit-btn" type="reset" value="clear">
+            </div>
+        </form>
+    </body>
+</html>
